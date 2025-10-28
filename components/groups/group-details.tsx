@@ -212,7 +212,7 @@ export function GroupDetails({
 
       {/* Quick Actions */}
 
-      <div className="grid gap-4 md:grid-cols-2">
+      <div className="grid gap-4 md:grid-cols-2 mt-4">
         <Card>
           <CardContent className="p-6">
             <div className="flex items-center gap-3">
